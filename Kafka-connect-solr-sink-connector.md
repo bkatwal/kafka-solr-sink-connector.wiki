@@ -1,4 +1,5 @@
-# kafka-solr-sink-connector
+This is a connector for getting data out of Apache Kafka into solr. \nIt is built off of the Kafka Connect framework, and therefore automatically supports pluggable encoding converters, single message transforms, and other useful features.\nElasticsearch 5.x is required (6.x is not supported due to a known issue).",
+
 This is simple Java based solr sink kafka connector, that takes plain json data from kafka topic and push to solr, uses solr cloud.
 
 Note: for now only plain JSON data is supported and keep schemas.enable=false for value converter.
