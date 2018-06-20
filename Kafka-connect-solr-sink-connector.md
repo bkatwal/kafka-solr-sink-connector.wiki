@@ -3,9 +3,9 @@ It is built off of the Kafka Connect framework, and therefore automatically supp
 
 Note: for now only plain JSON data is supported and keep schemas.enable=false for value converter.
 
-Refer/Use configuration: <a href="https://github.com/bkatwal/kafka-solr-sink-connector/tree/master/config">config files</a>
+To use this connector, refer/Use configuration: <a href="https://github.com/bkatwal/kafka-solr-sink-connector/tree/master/config">config files</a>
 
-Mandatory Fields:
+Below are the mandatory Fields:
 
 <pre>
 <code>
@@ -14,7 +14,6 @@ topics=your toipic name
 solr.collection=your solr collection name
   
 solr.zkhosts=comma separated zookeeper hosts
-
   example: localhost:2181,localhost:2183,localhost:2182
  </code>
 </pre>
