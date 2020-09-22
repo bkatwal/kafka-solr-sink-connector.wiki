@@ -10,7 +10,7 @@ Config Name|Description|Config Value|Is Mandatory?|
 topics|topic to listen to|topic name|Yes|
 solr.collection|Solr Collection name where topic data needs to be pushed|Collection Name|Yes|
 solr.mode|Mode on which solr is running, pass solr node url|CLOUD or STANDALONE|Yes|
-solr.url|If `solr.mode` is `CLOUD`, pass comma seperated zookeeper url else pass standalone solr server url|url|Yes|
+solr.url|If `solr.mode` is `CLOUD`, pass comma seperated zookeeper url else pass standalone solr server url|url e.g: For Cloud based: `10.12.15.196:2181,10.12.15.196:2181` and for standalone: `localhost:8983`|Yes|
 connector.class|Connector class name|com.bkatwal.kafkaproject.SolrSinkConnector|Yes|
 commit.within.ms|commit within ms value for solr update, if none passes defaults to 10 ms|int value|No|
 
